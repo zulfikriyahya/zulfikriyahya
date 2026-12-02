@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="304" viewBox="0 0 1200 304" role="img" aria-label="Arsitektur dan Standar Teknologi Ekosistem ZEDLABS">
+  <rect x="0" y="0" width="1200" height="304" rx="12" fill="#0d1117"/>
+  <rect x="1" y="1" width="1198" height="302" rx="11" fill="none" stroke="#30363d" stroke-width="1.5"/>
+
+  <!-- Header bar -->
+  <text x="28" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.4" fill="#8b949e">ARSITEKTUR PRODUKSI  //  ZULFIKRIYAHYA &amp; ZEDLABS-TEKNOLOGI-INDONESIA</text>
+  <line x1="28" y1="48" x2="1172" y2="48" stroke="#21262d" stroke-width="1"/>
+
+  <!-- Kolom 1: Klien & Antarmuka -->
+  <g>
+    <rect x="28" y="66" width="268" height="212" rx="8" fill="#161b22" stroke="#30363d"/>
+    <rect x="28" y="66" width="268" height="4" rx="2" fill="#2f81f7"/>
+    <text x="46" y="96" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1" fill="#2f81f7">01 / KLIEN &amp; ANTARMUKA</text>
+    <line x1="46" y1="108" x2="278" y2="108" stroke="#21262d"/>
+
+    <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+      <text x="46" y="132" font-size="14" font-weight="700" fill="#e6edf3">Astro SSR + React 19</text>
+      <text x="46" y="149" font-size="12" fill="#8b949e">MPA, Islands, BFF /api/*, PWA</text>
+
+      <text x="46" y="178" font-size="14" font-weight="700" fill="#e6edf3">Tailwind v4 + Primer</text>
+      <text x="46" y="195" font-size="12" fill="#8b949e">Token terang/gelap, Lexend, Playwright</text>
+
+      <text x="46" y="224" font-size="14" font-weight="700" fill="#e6edf3">Desktop &amp; Mobile Native</text>
+      <text x="46" y="241" font-size="12" fill="#8b949e">Gio (Go), Wails v2, Tauri, Kotlin, Flutter</text>
+    </g>
+    <text x="46" y="266" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#6e7681">TypeScript · Go · Kotlin · Rust</text>
+  </g>
+
+  <!-- Panah 1 -> 2 -->
+  <path d="M298 172 L316 172" stroke="#30363d" stroke-width="2"/>
+  <polygon points="314,167 322,172 314,177" fill="#8b949e"/>
+
+  <!-- Kolom 2: Layanan Inti & Keamanan -->
+  <g>
+    <rect x="322" y="66" width="268" height="212" rx="8" fill="#161b22" stroke="#30363d"/>
+    <rect x="322" y="66" width="268" height="4" rx="2" fill="#e8971b"/>
+    <text x="340" y="96" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1" fill="#e8971b">02 / BACKEND &amp; KEAMANAN</text>
+    <line x1="340" y1="108" x2="572" y2="108" stroke="#21262d"/>
+
+    <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+      <text x="340" y="132" font-size="14" font-weight="700" fill="#e6edf3">Go Microservices</text>
+      <text x="340" y="149" font-size="12" fill="#8b949e">net/http, pgx/v5, sqlc, OpenAPI 3.1</text>
+
+      <text x="340" y="178" font-size="14" font-weight="700" fill="#e6edf3">Autentikasi &amp; Kriptografi</text>
+      <text x="340" y="195" font-size="12" fill="#8b949e">JWT EdDSA, Argon2id, TOTP, AES-256</text>
+
+      <text x="340" y="224" font-size="14" font-weight="700" fill="#e6edf3">Integrasi &amp; Keandalan</text>
+      <text x="340" y="241" font-size="12" fill="#8b949e">HMAC-SHA256 v2, Outbox, Hash-Chain</text>
+    </g>
+    <text x="340" y="266" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#6e7681">Go · PHP (Legacy) · Python · Node</text>
+  </g>
+
+  <!-- Panah 2 -> 3 -->
+  <path d="M592 172 L610 172" stroke="#30363d" stroke-width="2"/>
+  <polygon points="608,167 616,172 608,177" fill="#8b949e"/>
+
+  <!-- Kolom 3: Data & Penyimpanan -->
+  <g>
+    <rect x="616" y="66" width="268" height="212" rx="8" fill="#161b22" stroke="#30363d"/>
+    <rect x="616" y="66" width="268" height="4" rx="2" fill="#3fb950"/>
+    <text x="634" y="96" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1" fill="#3fb950">03 / DATA &amp; PENYIMPANAN</text>
+    <line x1="634" y1="108" x2="866" y2="108" stroke="#21262d"/>
+
+    <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+      <text x="634" y="132" font-size="14" font-weight="700" fill="#e6edf3">PostgreSQL Multi-Tenant</text>
+      <text x="634" y="149" font-size="12" fill="#8b949e">FORCE RLS, PgBouncer, pgBackRest</text>
+
+      <text x="634" y="178" font-size="14" font-weight="700" fill="#e6edf3">Redis ACL Terisolasi</text>
+      <text x="634" y="195" font-size="12" fill="#8b949e">Sesi, rate limit fail-closed, lock</text>
+
+      <text x="634" y="224" font-size="14" font-weight="700" fill="#e6edf3">SQLite &amp; Penyimpanan Lokal</text>
+      <text x="634" y="241" font-size="12" fill="#8b949e">Aplikasi desktop offline &amp; layanan ringan</text>
+    </g>
+    <text x="634" y="266" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#6e7681">PL/pgSQL · SQL · Redis · SQLite</text>
+  </g>
+
+  <!-- Panah 3 -> 4 -->
+  <path d="M886 172 L904 172" stroke="#30363d" stroke-width="2"/>
+  <polygon points="902,167 910,172 902,177" fill="#8b949e"/>
+
+  <!-- Kolom 4: Infrastruktur & IoT Edge -->
+  <g>
+    <rect x="910" y="66" width="262" height="212" rx="8" fill="#161b22" stroke="#30363d"/>
+    <rect x="910" y="66" width="262" height="4" rx="2" fill="#a371f7"/>
+    <text x="928" y="96" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1" fill="#a371f7">04 / INFRASTRUKTUR &amp; IOT</text>
+    <line x1="928" y1="108" x2="1154" y2="108" stroke="#21262d"/>
+
+    <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+      <text x="928" y="132" font-size="14" font-weight="700" fill="#e6edf3">Proxmox VE &amp; Debian LXC</text>
+      <text x="928" y="149" font-size="12" fill="#8b949e">Native systemd, Nginx, tanpa Docker</text>
+
+      <text x="928" y="178" font-size="14" font-weight="700" fill="#e6edf3">Cloudflare &amp; Otomasi</text>
+      <text x="928" y="195" font-size="12" fill="#8b949e">Tunnel, DNS, GitHub Actions, Makefile</text>
+
+      <text x="928" y="224" font-size="14" font-weight="700" fill="#e6edf3">Perangkat Keras &amp; Edge</text>
+      <text x="928" y="241" font-size="12" fill="#8b949e">ESP32, LoRa, RFID, RasPi, ADB/scrcpy</text>
+    </g>
+    <text x="928" y="266" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#6e7681">C/C++ · Rust · Shell · Linux</text>
+  </g>
+</svg>

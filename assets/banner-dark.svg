@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-label="Yahya Zulfikri — Founder &amp; Systems Engineer, ZEDLABS Teknologi Indonesia">
+  <defs>
+    <pattern id="grid-dark" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#30363d" opacity="0.65"/>
+    </pattern>
+    <linearGradient id="accent-dark" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#e8971b"/>
+      <stop offset="45%" stop-color="#2f81f7"/>
+      <stop offset="100%" stop-color="#2f81f7" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="0" y="0" width="1200" height="280" rx="12" fill="#0d1117"/>
+  <rect x="1" y="1" width="1198" height="278" rx="11" fill="url(#grid-dark)" stroke="#30363d" stroke-width="1.5"/>
+
+  <!-- Garis aksen atas -->
+  <rect x="1" y="1" width="1198" height="4" rx="2" fill="url(#accent-dark)"/>
+
+  <!-- Bar aksen kiri -->
+  <rect x="44" y="46" width="5" height="188" rx="2.5" fill="#e8971b"/>
+
+  <!-- Kolom Kiri: Identitas -->
+  <text x="68" y="64" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600" letter-spacing="1.6" fill="#e8971b">ZEDLABS TEKNOLOGI INDONESIA  //  BANTEN, INDONESIA</text>
+
+  <text x="66" y="122" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="48" font-weight="800" letter-spacing="-0.8" fill="#e6edf3">Yahya Zulfikri</text>
+
+  <text x="68" y="156" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="500" fill="#9198a1">Founder &amp; Systems Engineer — Web, Desktop, Infrastruktur &amp; IoT</text>
+
+  <!-- Baris lencana ringkas -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" text-anchor="middle">
+    <rect x="68" y="186" width="196" height="30" rx="6" fill="#161b22" stroke="#30363d"/>
+    <text x="166" y="205" fill="#e6edf3">Go · TS · Rust · Kotlin</text>
+
+    <rect x="274" y="186" width="166" height="30" rx="6" fill="#161b22" stroke="#30363d"/>
+    <text x="357" y="205" fill="#e6edf3">Astro · React · Gio</text>
+
+    <rect x="450" y="186" width="164" height="30" rx="6" fill="#161b22" stroke="#30363d"/>
+    <text x="532" y="205" fill="#e6edf3">PostgreSQL · Redis</text>
+
+    <rect x="624" y="186" width="144" height="30" rx="6" fill="#161b22" stroke="#30363d"/>
+    <text x="696" y="205" fill="#e6edf3">Proxmox · ESP32</text>
+  </g>
+
+  <text x="68" y="242" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#8b949e">Membangun sistem produksi multi-tenant, aplikasi native lintas platform, dan perangkat keras IoT.</text>
+
+  <!-- Kolom Kanan: Panel Ringkas -->
+  <rect x="816" y="42" width="340" height="196" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+  <rect x="816" y="42" width="340" height="34" rx="8" fill="#21262d"/>
+  <rect x="816" y="68" width="340" height="8" fill="#21262d"/>
+  <line x1="816" y1="76" x2="1156" y2="76" stroke="#30363d" stroke-width="1"/>
+
+  <circle cx="836" cy="59" r="4.5" fill="#3fb950"/>
+  <text x="850" y="63" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="0.8" fill="#e6edf3">PROFIL TEKNIS</text>
+  <text x="1138" y="63" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#8b949e">SEJAK 2017</text>
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">
+    <text x="836" y="106" fill="#8b949e">ORGANISASI</text>
+    <text x="926" y="106" font-weight="600" fill="#e6edf3">ZEDLABS Teknologi ID</text>
+
+    <text x="836" y="136" fill="#8b949e">INSTANSI</text>
+    <text x="926" y="136" font-weight="600" fill="#e6edf3">MTsN 1 Pandeglang</text>
+
+    <text x="836" y="166" fill="#8b949e">ARSITEKTUR</text>
+    <text x="926" y="166" font-weight="600" fill="#e6edf3">Microservices &amp; RLS</text>
+
+    <text x="836" y="196" fill="#8b949e">DOMAIN</text>
+    <text x="926" y="196" font-weight="600" fill="#2f81f7">zedlabs.id</text>
+
+    <text x="836" y="222" fill="#8b949e">KONTAK</text>
+    <text x="926" y="222" font-weight="600" fill="#e8971b">dev@zedlabs.id</text>
+  </g>
+</svg>

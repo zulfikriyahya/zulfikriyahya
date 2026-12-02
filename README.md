@@ -1,103 +1,103 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
-  <img alt="Yahya Zulfikri — Founder dan Systems Engineer di ZEDLABS Teknologi Indonesia" src="./assets/banner-dark.svg" width="100%" />
+  <img alt="Yahya Zulfikri, pengembang perangkat lunak di ZEDLABS Teknologi Indonesia" src="./assets/banner-light.svg" width="100%" />
 </picture>
 
 <p align="center">
-  <a href="https://zedlabs.id"><img src="https://img.shields.io/badge/ZEDLABS-zedlabs.id-000079?style=flat-square" alt="Situs ZEDLABS" /></a>
-  <a href="https://github.com/ZEDLABS-TEKNOLOGI-INDONESIA"><img src="https://img.shields.io/badge/Organisasi-ZEDLABS--TEKNOLOGI--INDONESIA-161b22?style=flat-square&logo=github&logoColor=ffffff" alt="Organisasi GitHub ZEDLABS" /></a>
-  <a href="https://www.linkedin.com/in/zulfikriyahya"><img src="https://img.shields.io/badge/LinkedIn-zulfikriyahya-0a66c2?style=flat-square&logo=linkedin&logoColor=ffffff" alt="LinkedIn Yahya Zulfikri" /></a>
-  <a href="mailto:dev@zedlabs.id"><img src="https://img.shields.io/badge/Email-dev%40zedlabs.id-e8971b?style=flat-square&logo=gmail&logoColor=ffffff" alt="Email dev@zedlabs.id" /></a>
+  <a href="https://zedlabs.id"><img src="https://img.shields.io/badge/SITUS-zedlabs.id-FFD759?style=flat-square&labelColor=191A20" alt="Situs zedlabs.id" /></a>
+  <a href="https://github.com/ZEDLABS-TEKNOLOGI-INDONESIA"><img src="https://img.shields.io/badge/ORGANISASI-ZEDLABS--TEKNOLOGI--INDONESIA-D1C2FF?style=flat-square&labelColor=191A20" alt="Organisasi GitHub ZEDLABS" /></a>
+  <a href="https://www.linkedin.com/in/zulfikriyahya"><img src="https://img.shields.io/badge/LINKEDIN-zulfikriyahya-A9EDCD?style=flat-square&labelColor=191A20" alt="LinkedIn Yahya Zulfikri" /></a>
+  <a href="mailto:dev@zedlabs.id"><img src="https://img.shields.io/badge/EMAIL-dev%40zedlabs.id-FFB0A0?style=flat-square&labelColor=191A20" alt="Email dev@zedlabs.id" /></a>
 </p>
 
 ---
 
 ### Tentang
 
-Saya **Yahya Zulfikri**, pendiri dan arsitek sistem di **[ZEDLABS Teknologi Indonesia](https://github.com/ZEDLABS-TEKNOLOGI-INDONESIA)** sekaligus Teknisi TI di **MTs Negeri 1 Pandeglang**, Banten. Sejak 2017, saya merancang dan membangun perangkat lunak produksi dari lapisan infrastruktur hingga antarmuka pengguna — mencakup layanan web multi-tenant, aplikasi desktop dan mobile native, perangkat keras IoT, serta pengelolaan server Linux.
+Saya Yahya Zulfikri. Sehari-hari saya mengembangkan perangkat lunak di [ZEDLABS Teknologi Indonesia](https://github.com/ZEDLABS-TEKNOLOGI-INDONESIA) dan bekerja sebagai teknisi TI di MTs Negeri 1 Pandeglang, Banten.
 
-Fokus utama saya saat ini adalah membangun ekosistem layanan pendidikan dan operasional instansi yang terintegrasi melalui arsitektur microservices berbasis **Go**, frontend **Astro SSR + React**, basis data **PostgreSQL multi-tenant (RLS)**, dan infrastruktur **Proxmox LXC** yang ringan serta terukur.
+Sejak 2017 saya mengerjakan aplikasi web, layanan backend, perangkat lunak desktop, perangkat IoT, dan pengelolaan server Linux. Sebagian besar pekerjaan saya berkaitan dengan kebutuhan operasional sekolah dan instansi. Prinsip kerja yang saya pegang sederhana: bangun sistem yang jelas, aman, hemat sumber daya, dan mudah dirawat dalam jangka panjang.
 
 ---
 
-### Arsitektur Produksi
+### Stack Utama
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/arsitektur-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/arsitektur-light.svg" />
-  <img alt="Diagram arsitektur produksi ekosistem zulfikriyahya dan ZEDLABS Teknologi Indonesia" src="./assets/arsitektur-dark.svg" width="100%" />
+  <img alt="Peta stack teknologi yang dipakai pada repositori zulfikriyahya dan ZEDLABS Teknologi Indonesia" src="./assets/arsitektur-light.svg" width="100%" />
 </picture>
 
 ---
 
-### Teknologi yang Digunakan
+### Teknologi yang Dipakai
 
-Daftar berikut disusun langsung dari stack produksi di repositori [@zulfikriyahya](https://github.com/zulfikriyahya?tab=repositories) dan [@ZEDLABS-TEKNOLOGI-INDONESIA](https://github.com/ZEDLABS-TEKNOLOGI-INDONESIA).
+Teknologi berikut mencerminkan stack yang digunakan secara nyata pada repositori [@zulfikriyahya](https://github.com/zulfikriyahya?tab=repositories) dan [@ZEDLABS-TEKNOLOGI-INDONESIA](https://github.com/ZEDLABS-TEKNOLOGI-INDONESIA).
 
-| Lapisan | Teknologi & Standar | Peran di Proyek |
+| Bidang | Teknologi | Penggunaan |
 |---|---|---|
-| **Bahasa Utama** | Go, TypeScript, JavaScript, Rust, Kotlin, Dart, Python, PHP, C/C++, PL/pgSQL, Shell | Layanan backend, web, desktop native, mobile, firmware mikrokontroler, dan otomasi sistem |
-| **Web & Desain** | Astro SSR (`@astrojs/node`), React 19, Tailwind CSS v4, GitHub Primer, MDX, PWA, Playwright | Portal instansi, panel admin MPA/Islands, sistem desain terang/gelap, pengujian lintas viewport |
-| **Desktop & Mobile** | Gio (Go), Wails v2, Tauri (Rust), Kotlin Android, Flutter, NSIS | Utilitas desktop Linux/Windows offline, aplikasi mobile instansi, dan kemasan installer |
-| **Backend & API** | Go `net/http`, `pgx/v5`, `sqlc`, OpenAPI 3.1, Transactional Outbox, Node.js, Laravel (legacy) | Microservices terpisah (`api`, `worker`, `migrasi`), gateway WhatsApp, dan layanan integrasi |
-| **Data & Cache** | PostgreSQL (`FORCE RLS`, PgBouncer, pgBackRest), Redis (ACL), SQLite | Basis data terpusat multi-tenant, manajemen sesi, rate limit fail-closed, dan penyimpanan offline |
-| **Keamanan** | JWT EdDSA, Argon2id, TOTP MFA, HMAC-SHA256 v2, AES-256-GCM, Audit Hash-Chain | Autentikasi berputar, isolasi tenant lintas instansi, enkripsi data sensitif, dan log audit utuh |
-| **Infrastruktur** | Proxmox VE (LXC), Debian Linux, systemd, Nginx, Cloudflare (Tunnel, DNS, CDN), Makefile, GitHub Actions, UPX | Isolasi kontainer native tanpa Docker, deploy atomik idempoten, dan otomasi CI/CD |
-| **IoT & Perangkat** | ESP32, Arduino, Raspberry Pi, RFID/NFC, Bluetooth, LoRa, Rust Serial Bridge, ADB, scrcpy | Mesin presensi fisik, jembatan serial RFID/SDCard, kiosk, bel otomatis, dan utilitas Android USB |
+| **Bahasa** | Go, TypeScript, JavaScript, Rust, Kotlin, Dart, Python, PHP, C/C++, PL/pgSQL, Shell | Layanan backend, web, aplikasi desktop, mobile, firmware perangkat, dan skrip otomasi |
+| **Web** | Astro SSR (`@astrojs/node`), React, Tailwind CSS v4, MDX, PWA, Playwright | Situs instansi, panel administrasi, dokumentasi, dan pengujian antarmuka |
+| **Desktop & Mobile** | Gio (Go), Wails v2, Tauri (Rust), Kotlin Android, Flutter, NSIS | Aplikasi desktop offline Linux/Windows, aplikasi Android, dan kemasan installer |
+| **Backend & API** | Go `net/http`, `pgx/v5`, `sqlc`, OpenAPI 3.1, Outbox, Node.js, Laravel (legacy) | Layanan API, worker latar belakang, gateway WhatsApp, dan perawatan sistem lama |
+| **Basis Data & Cache** | PostgreSQL (`FORCE RLS`, PgBouncer, pgBackRest), Redis (ACL), SQLite | Basis data multi-tenant, manajemen sesi, pembatas laju, dan penyimpanan lokal |
+| **Keamanan** | JWT EdDSA, Argon2id, TOTP MFA, HMAC-SHA256, AES-256-GCM, Audit Hash-Chain | Autentikasi sesi, isolasi data antar instansi, verifikasi integrasi, dan pencatatan audit |
+| **Server & Deploy** | Proxmox VE (LXC), Debian Linux, systemd, Nginx, Cloudflare (Tunnel, DNS), Makefile, GitHub Actions, UPX | Menjalankan layanan secara native di LXC tanpa Docker dan otomasi rilis |
+| **IoT & Perangkat** | ESP32, Arduino, Raspberry Pi, RFID/NFC, Bluetooth, LoRa, Rust Serial, ADB, scrcpy | Mesin presensi fisik, pembaca kartu RFID, kiosk, bel otomatis, dan utilitas Android USB |
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Go-161b22?style=flat-square&logo=go&logoColor=00ADD8" alt="Go" />
-  <img src="https://img.shields.io/badge/TypeScript-161b22?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Rust-161b22?style=flat-square&logo=rust&logoColor=F74C00" alt="Rust" />
-  <img src="https://img.shields.io/badge/Kotlin-161b22?style=flat-square&logo=kotlin&logoColor=7F52FF" alt="Kotlin" />
-  <img src="https://img.shields.io/badge/Flutter-161b22?style=flat-square&logo=flutter&logoColor=02569B" alt="Flutter" />
-  <img src="https://img.shields.io/badge/Python-161b22?style=flat-square&logo=python&logoColor=3776AB" alt="Python" />
-  <img src="https://img.shields.io/badge/PHP-161b22?style=flat-square&logo=php&logoColor=777BB4" alt="PHP" />
-  <img src="https://img.shields.io/badge/C%2FC%2B%2B-161b22?style=flat-square&logo=cplusplus&logoColor=00599C" alt="C/C++" />
-  <img src="https://img.shields.io/badge/Shell-161b22?style=flat-square&logo=gnubash&logoColor=ffffff" alt="Shell" />
+  <img src="https://img.shields.io/badge/Go-191A20?style=flat-square&logo=go&logoColor=A9EDCD" alt="Go" />
+  <img src="https://img.shields.io/badge/TypeScript-191A20?style=flat-square&logo=typescript&logoColor=D1C2FF" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Rust-191A20?style=flat-square&logo=rust&logoColor=FFB0A0" alt="Rust" />
+  <img src="https://img.shields.io/badge/Kotlin-191A20?style=flat-square&logo=kotlin&logoColor=D1C2FF" alt="Kotlin" />
+  <img src="https://img.shields.io/badge/Flutter-191A20?style=flat-square&logo=flutter&logoColor=A9EDCD" alt="Flutter" />
+  <img src="https://img.shields.io/badge/Python-191A20?style=flat-square&logo=python&logoColor=FFD759" alt="Python" />
+  <img src="https://img.shields.io/badge/PHP-191A20?style=flat-square&logo=php&logoColor=D1C2FF" alt="PHP" />
+  <img src="https://img.shields.io/badge/C%2FC%2B%2B-191A20?style=flat-square&logo=cplusplus&logoColor=FFFDF5" alt="C/C++" />
+  <img src="https://img.shields.io/badge/Shell-191A20?style=flat-square&logo=gnubash&logoColor=FFD759" alt="Shell" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Astro-161b22?style=flat-square&logo=astro&logoColor=FF5D01" alt="Astro" />
-  <img src="https://img.shields.io/badge/React-161b22?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-161b22?style=flat-square&logo=tailwindcss&logoColor=06B6D4" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/Tauri-161b22?style=flat-square&logo=tauri&logoColor=FFC131" alt="Tauri" />
-  <img src="https://img.shields.io/badge/PostgreSQL-161b22?style=flat-square&logo=postgresql&logoColor=4169E1" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/Redis-161b22?style=flat-square&logo=redis&logoColor=DC382D" alt="Redis" />
-  <img src="https://img.shields.io/badge/SQLite-161b22?style=flat-square&logo=sqlite&logoColor=0F80CC" alt="SQLite" />
-  <img src="https://img.shields.io/badge/Proxmox-161b22?style=flat-square&logo=proxmox&logoColor=E57000" alt="Proxmox" />
-  <img src="https://img.shields.io/badge/Debian-161b22?style=flat-square&logo=debian&logoColor=A81D33" alt="Debian" />
-  <img src="https://img.shields.io/badge/Nginx-161b22?style=flat-square&logo=nginx&logoColor=009639" alt="Nginx" />
-  <img src="https://img.shields.io/badge/Cloudflare-161b22?style=flat-square&logo=cloudflare&logoColor=F38020" alt="Cloudflare" />
-  <img src="https://img.shields.io/badge/ESP32-161b22?style=flat-square&logo=espressif&logoColor=E7352C" alt="ESP32" />
-  <img src="https://img.shields.io/badge/Raspberry_Pi-161b22?style=flat-square&logo=raspberrypi&logoColor=A22846" alt="Raspberry Pi" />
+  <img src="https://img.shields.io/badge/Astro-191A20?style=flat-square&logo=astro&logoColor=FFB0A0" alt="Astro" />
+  <img src="https://img.shields.io/badge/React-191A20?style=flat-square&logo=react&logoColor=A9EDCD" alt="React" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-191A20?style=flat-square&logo=tailwindcss&logoColor=A9EDCD" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/Tauri-191A20?style=flat-square&logo=tauri&logoColor=FFD759" alt="Tauri" />
+  <img src="https://img.shields.io/badge/PostgreSQL-191A20?style=flat-square&logo=postgresql&logoColor=D1C2FF" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/Redis-191A20?style=flat-square&logo=redis&logoColor=FFB0A0" alt="Redis" />
+  <img src="https://img.shields.io/badge/SQLite-191A20?style=flat-square&logo=sqlite&logoColor=A9EDCD" alt="SQLite" />
+  <img src="https://img.shields.io/badge/Proxmox-191A20?style=flat-square&logo=proxmox&logoColor=FFD759" alt="Proxmox" />
+  <img src="https://img.shields.io/badge/Debian-191A20?style=flat-square&logo=debian&logoColor=FFB0A0" alt="Debian" />
+  <img src="https://img.shields.io/badge/Nginx-191A20?style=flat-square&logo=nginx&logoColor=A9EDCD" alt="Nginx" />
+  <img src="https://img.shields.io/badge/Cloudflare-191A20?style=flat-square&logo=cloudflare&logoColor=FFD759" alt="Cloudflare" />
+  <img src="https://img.shields.io/badge/ESP32-191A20?style=flat-square&logo=espressif&logoColor=FFB0A0" alt="ESP32" />
+  <img src="https://img.shields.io/badge/Raspberry_Pi-191A20?style=flat-square&logo=raspberrypi&logoColor=FFB0A0" alt="Raspberry Pi" />
 </p>
 
 ---
 
 ### Proyek Publik Pilihan
 
-| Proyek | Stack | Ringkasan |
+| Repositori | Teknologi | Keterangan |
 |---|---|---|
-| [zedlabs-android](https://github.com/zulfikriyahya/zedlabs-android) | `Go` `Gio` `ADB` `scrcpy` | Aplikasi desktop Linux & Windows untuk pencadangan satu arah terverifikasi SHA-256, transfer berkas, dan mirroring Android via USB. |
-| [zedlabs-wedding-service](https://github.com/ZEDLABS-TEKNOLOGI-INDONESIA/zedlabs-wedding-service) | `Astro` `React` `TypeScript` `SQLite` | Platform undangan pernikahan interaktif dengan manajemen tamu, RSVP real-time, dan notifikasi otomatis. |
-| [sirkulasi-ompreng](https://github.com/ZEDLABS-TEKNOLOGI-INDONESIA/sirkulasi-ompreng) | `Go` `Wails v2` `SQLite` `RFID` | Aplikasi desktop offline pencatatan sirkulasi Makanan Bergizi Gratis (MBG) berbasis kartu RFID dengan ekspor Excel dan PDF. |
-| [kartu-madrasah](https://github.com/ZEDLABS-TEKNOLOGI-INDONESIA/kartu-madrasah) | `Go` `SVG` `Inkscape` | Generator massal kartu identitas standar KTP dari templat SVG dan data CSV. |
-| [rfid_bridge](https://github.com/ZEDLABS-TEKNOLOGI-INDONESIA/rfid_bridge) & [sdcard_bridge](https://github.com/ZEDLABS-TEKNOLOGI-INDONESIA/sdcard_bridge) | `Rust` `Serial` `Embedded` | Jembatan perangkat keras serial lintas platform untuk pembaca kartu RFID dan pengelolaan SD Card perangkat. |
-| [class-monitoring](https://github.com/ZEDLABS-TEKNOLOGI-INDONESIA/class-monitoring) | `ESP32` `LoRa` `Bluetooth` `PHP` | Sistem pemantauan kehadiran berbasis IoT dengan notifikasi WhatsApp otomatis ke orang tua dan pengelola. |
-| [koding-penggalang](https://github.com/zulfikriyahya/koding-penggalang) | `Python` `CLI` `GUI` | Modul belajar, latihan soal, dan penguji otomatis untuk Lomba Coding Python Pramuka Penggalang (SMP/MTs). |
-| [router-setup](https://github.com/ZEDLABS-TEKNOLOGI-INDONESIA/router-setup) & [dokumentasi-debian-12](https://github.com/ZEDLABS-TEKNOLOGI-INDONESIA/dokumentasi-debian-12) | `Linux` `Shell` `MDX` | Skrip konfigurasi router WiFi-to-LAN pada Linux serta panduan pengelolaan server dan desktop Debian. |
+| [zedlabs-android](https://github.com/zulfikriyahya/zedlabs-android) | `Go` `Gio` `ADB` `scrcpy` | Aplikasi desktop Linux dan Windows untuk pencadangan satu arah terverifikasi SHA-256, transfer berkas, dan mirroring Android lewat USB. |
+| [zedlabs-wedding-service](https://github.com/ZEDLABS-TEKNOLOGI-INDONESIA/zedlabs-wedding-service) | `Astro` `React` `TypeScript` `SQLite` | Layanan web undangan pernikahan dengan pengelolaan daftar tamu, konfirmasi kehadiran (RSVP), dan notifikasi otomatis. |
+| [sirkulasi-ompreng](https://github.com/ZEDLABS-TEKNOLOGI-INDONESIA/sirkulasi-ompreng) | `Go` `Wails v2` `SQLite` `RFID` | Aplikasi desktop offline untuk mencatat pengambilan dan pengembalian ompreng MBG memakai kartu RFID, dengan ekspor Excel dan PDF. |
+| [kartu-madrasah](https://github.com/ZEDLABS-TEKNOLOGI-INDONESIA/kartu-madrasah) | `Go` `SVG` `Inkscape` | Aplikasi web untuk mencetak kartu identitas ukuran KTP secara massal dari templat SVG dan berkas CSV. |
+| [rfid_bridge](https://github.com/ZEDLABS-TEKNOLOGI-INDONESIA/rfid_bridge) & [sdcard_bridge](https://github.com/ZEDLABS-TEKNOLOGI-INDONESIA/sdcard_bridge) | `Rust` `Serial` `Embedded` | Program perantara serial untuk membaca kartu RFID dan mengelola berkas SD Card pada perangkat. |
+| [class-monitoring](https://github.com/ZEDLABS-TEKNOLOGI-INDONESIA/class-monitoring) | `ESP32` `LoRa` `Bluetooth` `PHP` | Sistem pencatatan kehadiran berbasis perangkat IoT dengan notifikasi WhatsApp untuk orang tua dan pihak sekolah. |
+| [koding-penggalang](https://github.com/zulfikriyahya/koding-penggalang) | `Python` `CLI` `GUI` | Modul belajar, paket latihan, dan penguji otomatis untuk kegiatan lomba koding Python Pramuka Penggalang tingkat SMP/MTs. |
+| [router-setup](https://github.com/ZEDLABS-TEKNOLOGI-INDONESIA/router-setup) & [dokumentasi-debian-12](https://github.com/ZEDLABS-TEKNOLOGI-INDONESIA/dokumentasi-debian-12) | `Linux` `Shell` `MDX` | Skrip pengaturan komputer Linux sebagai router WiFi-to-LAN serta catatan instalasi dan pengelolaan Debian. |
 
 ---
 
-### Rekam Jejak
+### Pengalaman
 
-| Periode | Peran & Instansi | Fokus Utama |
+| Tahun | Peran | Lingkup Pekerjaan |
 |---|---|---|
-| **2017 — Sekarang** | Independent Systems & Full-Stack Engineer | Perancangan aplikasi web, desktop, otomasi, dan konsultasi sistem secara langsung. |
-| **2018 — Sekarang** | Founder & Lead Architect, **ZEDLABS Teknologi Indonesia** | Pengembangan ekosistem layanan multi-tenant, integrasi WhatsApp, pembayaran, dan perangkat keras sekolah/instansi. |
-| **2022 — Sekarang** | Teknisi TI, **MTs Negeri 1 Pandeglang** | Pengelolaan infrastruktur jaringan, server lokal, sistem informasi madrasah, dan pembinaan talenta koding siswa. |
+| **2017 sampai sekarang** | Pengembang Perangkat Lunak Independen | Mengerjakan aplikasi web, utilitas desktop, otomasi, dan bantuan teknis sistem sesuai kebutuhan klien. |
+| **2018 sampai sekarang** | Pendiri, **ZEDLABS Teknologi Indonesia** | Merancang dan mengembangkan layanan administrasi instansi, integrasi WhatsApp, pembayaran, dan perangkat pendukung. |
+| **2022 sampai sekarang** | Teknisi TI, **MTs Negeri 1 Pandeglang** | Merawat jaringan, server lokal, sistem informasi madrasah, serta mendampingi siswa belajar pemrograman. |
 
 ---
 
@@ -106,11 +106,11 @@ Daftar berikut disusun langsung dari stack produksi di repositori [@zulfikriyahy
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zulfikriyahya/zulfikriyahya/output/github-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/zulfikriyahya/zulfikriyahya/output/github-snake-light.svg" />
-  <img alt="Grafik kontribusi GitHub zulfikriyahya" src="https://raw.githubusercontent.com/zulfikriyahya/zulfikriyahya/output/github-snake-dark.svg" width="100%" />
+  <img alt="Grafik kontribusi GitHub zulfikriyahya" src="https://raw.githubusercontent.com/zulfikriyahya/zulfikriyahya/output/github-snake-light.svg" width="100%" />
 </picture>
 
 ---
 
 <p align="center">
-  <sub>ZEDLABS Teknologi Indonesia · Banten, Indonesia · <a href="https://zedlabs.id">zedlabs.id</a> · <a href="mailto:dev@zedlabs.id">dev@zedlabs.id</a></sub>
+  <sub>Yahya Zulfikri / ZEDLABS Teknologi Indonesia / Banten, Indonesia / <a href="https://zedlabs.id">zedlabs.id</a> / <a href="mailto:dev@zedlabs.id">dev@zedlabs.id</a></sub>
 </p>

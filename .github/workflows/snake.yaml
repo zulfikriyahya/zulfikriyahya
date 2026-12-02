@@ -24,8 +24,8 @@ jobs:
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-snake-dark.svg?palette=github-dark&color_snake=#e8971b&color_dots=#161b22,#0e4429,#006d32,#26a641,#39d353
-            dist/github-snake-light.svg?palette=github-light&color_snake=#000079&color_dots=#ebedf0,#9be9a8,#40c463,#30a14e,#216e39
+            dist/github-snake-dark.svg?palette=github-dark&color_snake=#FFD759&color_dots=#171921,#2B4A3E,#4A8C72,#75C9A5,#A9EDCD
+            dist/github-snake-light.svg?palette=github-light&color_snake=#191A20&color_dots=#E6E1D3,#C7DFC9,#8BC9A3,#4AA678,#191A20
 
       - name: Publikasikan ke branch output
         uses: crazy-max/ghaction-github-pages@v3.1.0
